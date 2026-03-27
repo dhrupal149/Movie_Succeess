@@ -14,7 +14,7 @@ star_power = st.slider("Star Power (1-10)", 1, 10, 5)
 marketing = st.slider("Marketing Spend (₹ Crores)", 5, 100, 20)
 
 if st.button("Predict"):
-    url = "http://127.0.0.1:3000/predict"
+    url = "https://movie-succeess.onrender.com//predict"
     
     data = {
         "budget": budget,
